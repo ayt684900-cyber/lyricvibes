@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lyricvibes",
+  "version": "${version}",
+  "name": "LyricVibes",
+  "description": "A customizable on-screen song lyrics overlay. Search synced lyrics from LRCLIB or load your own .lrc files, and choose the font, position, size and style.",
+  "authors": ["LyricVibes contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.lyricvibes.LyricVibesClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

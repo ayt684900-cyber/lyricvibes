@@ -1,0 +1,9 @@
+{
+  "key.category.lyricvibes.main": "LyricVibes",
+  "key.lyricvibes.settings": "Open Settings",
+  "key.lyricvibes.toggle": "Play / Pause Lyrics",
+  "key.lyricvibes.restart": "Restart Lyrics",
+  "key.lyricvibes.hide": "Show / Hide Lyrics",
+  "key.lyricvibes.forward": "Nudge Lyrics Forward (+0.25s)",
+  "key.lyricvibes.back": "Nudge Lyrics Back (-0.25s)"
+}
